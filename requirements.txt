@@ -1,7 +1,7 @@
 arrow==1.4.0
 certifi==2026.10.23
 chardet==7.7.0
-decorator==5.3.1
+decorator==5.3.2
 idna==3.20
 importlib-metadata==10.2.0
 pbr==7.1.3
